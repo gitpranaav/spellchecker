@@ -1,0 +1,7 @@
+*.exe
+*.o
+*.obj
+.git
+.vscode
+web_ui/node_modules
+web_ui/dist
